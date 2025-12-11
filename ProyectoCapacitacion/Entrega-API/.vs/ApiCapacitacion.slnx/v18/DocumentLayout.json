@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\postgressqlconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\postgressqlconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\apicapacitacion.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\apicapacitacion.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\repositoris\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\repositoris\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\models\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\models\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\dtos\\updatecursodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\dtos\\updatecursodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\dtos\\createcursodtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\dtos\\createcursodtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|c:\\users\\admin\\onedrive\\escritorio\\nuevo\\proyectocapacitacion\\entrega-api\\apicapacitacion\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA27580D-3DAC-3279-D4E7-8FE1214859FB}|ApiCapacitacion\\ApiCapacitacion.csproj|solutionrelative:apicapacitacion\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Program.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Program.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:18:38.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiCapacitacion.http",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\ApiCapacitacion.http",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\ApiCapacitacion.http",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\ApiCapacitacion.http",
+              "RelativeToolTip": "ApiCapacitacion\\ApiCapacitacion.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-11T20:18:32.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\appsettings.json",
+              "RelativeToolTip": "ApiCapacitacion\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T20:17:21.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Postgressqlconfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Postgressqlconfiguration.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Postgressqlconfiguration.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Postgressqlconfiguration.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Postgressqlconfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:17:18.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CursoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Repositoris\\CursoRepository.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Repositoris\\CursoRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Repositoris\\CursoRepository.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Repositoris\\CursoRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:17:12.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Models\\Curso.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Models\\Curso.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Models\\Curso.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Models\\Curso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:16:58.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICursoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Interfaces\\ICursoRepository.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Interfaces\\ICursoRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Interfaces\\ICursoRepository.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Interfaces\\ICursoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:16:47.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateCursoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Dtos\\UpdateCursoDto.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Dtos\\UpdateCursoDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Dtos\\UpdateCursoDto.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Dtos\\UpdateCursoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:16:32.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateCursoDtb.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Dtos\\CreateCursoDtb.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Dtos\\CreateCursoDtb.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Dtos\\CreateCursoDtb.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Dtos\\CreateCursoDtb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:16:11.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CursoController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Controllers\\CursoController.cs",
+              "RelativeDocumentMoniker": "ApiCapacitacion\\Controllers\\CursoController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Escritorio\\nuevo\\ProyectoCapacitacion\\Entrega-API\\ApiCapacitacion\\Controllers\\CursoController.cs",
+              "RelativeToolTip": "ApiCapacitacion\\Controllers\\CursoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:15:26.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
